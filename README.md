@@ -32,9 +32,9 @@ After testing initial conditions within the calculated range (via manual paramet
 ### 3. Perturbation & Stability Verification
 To verify the orbital stability proposed in the paper, test points along the cycler were subjected to velocity perturbations and simulated over a short time interval. Recording the maximum deviation for each point produces the stability contour map below:
 
-<img width="978" height="260" alt="Stability Perturbation Parameters" src="https://github.com/user-attachments/assets/ee5cd6e0-3590-4b4b-839c-a389da1d0230" />
+<img width="811" height="530" alt="image" src="https://github.com/user-attachments/assets/2cc29085-3041-4003-a413-64a705435a6e" />
 
-<img width="857" height="530" alt="Cycler Stability Deviation Contour Map" src="https://github.com/user-attachments/assets/1a972fc7-5c54-4539-bb42-a3eaf86b9a1d" />
+<img width="857" height="530" alt="image" src="https://github.com/user-attachments/assets/aca2e69b-62de-4c26-8599-9311ceb0cc43" />
 
 ### 4. Orbital Transfer & Disturbance Rejection
 With stability verified, a massless particle was initialized in a circular orbit around one of the primary masses in the co-rotating frame. Using a saturated thrust control law under active disturbances, the particle was driven onto the system's symmetric stable cycler ($\mu = 0.001$, $C = 3.031605708907296$, $x_0 = -0.647047499999966$).
